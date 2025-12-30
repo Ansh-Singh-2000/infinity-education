@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Outfit } from 'next/font/google';
 import './globals.css';
+import Navbar from '@/components/Navbar';
 
 const outfit = Outfit({
   subsets: ['latin'],
@@ -20,7 +21,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${outfit.variable}`}>
+      <body className={`${outfit.variable} font-sans`}>
+        <Navbar />
         {children}
       </body>
     </html>

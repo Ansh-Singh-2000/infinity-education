@@ -1,23 +1,25 @@
 # Infinity Education - Project Rules and Goals
 
 ## Project Goals
-1.  **Primary Objective**: Provide seamless access to study materials (NCERT PDFs) for students of Class 8-10 (Starting with Class 10).
-2.  **User Experience**: "Wow" design, extremely premium, mobile-first, simple for non-tech users.
-3.  **Performance**: Static site generation for easy hosting (Cloudflare/Vercel) and fast loading via QR codes.
+1.  **Primary Objective**: Provide seamless access to comprehensive study materials for students of Class 8-10.
+2.  **Immediate Focus**: NCERT PDFs for Class 10 (Scalable to other resources like notes, videos, etc.).
+3.  **User Experience**: "Wow" design, extremely premium, mobile-first, simple for non-tech users.
+4.  **Performance**: Static site generation for easy hosting and fast loading.
 
 ## Design Guidelines
 -   **Aesthetics**: 
     -   Vibrant, harmonious color palettes (HSL variables).
-    -   Glassmorphism, dark/light mode support (via variables).
+    -   Glassmorphism, dark/light mode support.
     -   Smooth micro-animations and transitions.
-    -   Modern typography (Inter/Outfit).
 -   **Mobile-First**: All layouts must be optimized for vertical scrolling and touch interactions.
--   **No Hardcoding**: Use CSS variables for all colors, spacing, and fonts to ensure themeability.
+-   **Styling Strategy**: 
+    -   **Tailwind CSS**: Use for layout and utility classes.
+    -   **CSS Variables**: ALL colors and fonts must be defined as standard CSS variables (in `globals.css`) and referenced in Tailwind config. DO NOT hardcode hex/rgb values in Tailwind classes.
 
 ## Technical Stack & Rules
 -   **Framework**: Next.js (App Router).
 -   **Language**: TypeScript.
--   **Styling**: Vanilla CSS with CSS Variables (No Tailwind).
+-   **Styling**: Tailwind CSS + CSS Variables.
 -   **Structure**:
     -   `src/app`: Routes.
     -   `src/components`: Reusable UI components.

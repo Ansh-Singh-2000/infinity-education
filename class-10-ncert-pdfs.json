@@ -1,0 +1,425 @@
+{
+    "class": "10",
+    "academic_session": "2024-2025",
+    "subjects": [
+        {
+            "subject": "Mathematics",
+            "book_code": "jemh1",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "Real Numbers",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh101.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Polynomials",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh102.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "Pair of Linear Equations in Two Variables",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh103.pdf"
+                },
+                {
+                    "no": 4,
+                    "name": "Quadratic Equations",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh104.pdf"
+                },
+                {
+                    "no": 5,
+                    "name": "Arithmetic Progressions",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh105.pdf"
+                },
+                {
+                    "no": 6,
+                    "name": "Triangles",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh106.pdf"
+                },
+                {
+                    "no": 7,
+                    "name": "Coordinate Geometry",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh107.pdf"
+                },
+                {
+                    "no": 8,
+                    "name": "Introduction to Trigonometry",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh108.pdf"
+                },
+                {
+                    "no": 9,
+                    "name": "Some Applications of Trigonometry",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh109.pdf"
+                },
+                {
+                    "no": 10,
+                    "name": "Circles",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh110.pdf"
+                },
+                {
+                    "no": 11,
+                    "name": "Areas Related to Circles",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh111.pdf"
+                },
+                {
+                    "no": 12,
+                    "name": "Surface Areas and Volumes",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh112.pdf"
+                },
+                {
+                    "no": 13,
+                    "name": "Statistics",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh113.pdf"
+                },
+                {
+                    "no": 14,
+                    "name": "Probability",
+                    "url": "https://ncert.nic.in/textbook/pdf/jemh114.pdf"
+                }
+            ]
+        },
+        {
+            "subject": "Science",
+            "book_code": "jesc1",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "Chemical Reactions and Equations",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc101.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Acids, Bases and Salts",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc102.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "Metals and Non-metals",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc103.pdf"
+                },
+                {
+                    "no": 4,
+                    "name": "Carbon and its Compounds",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc104.pdf"
+                },
+                {
+                    "no": 5,
+                    "name": "Life Processes",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc105.pdf"
+                },
+                {
+                    "no": 6,
+                    "name": "Control and Coordination",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc106.pdf"
+                },
+                {
+                    "no": 7,
+                    "name": "How do Organisms Reproduce?",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc107.pdf"
+                },
+                {
+                    "no": 8,
+                    "name": "Heredity",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc108.pdf"
+                },
+                {
+                    "no": 9,
+                    "name": "Light – Reflection and Refraction",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc109.pdf"
+                },
+                {
+                    "no": 10,
+                    "name": "Human Eye and Colourful World",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc110.pdf"
+                },
+                {
+                    "no": 11,
+                    "name": "Electricity",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc111.pdf"
+                },
+                {
+                    "no": 12,
+                    "name": "Magnetic Effects of Electric Current",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc112.pdf"
+                },
+                {
+                    "no": 13,
+                    "name": "Our Environment",
+                    "url": "https://ncert.nic.in/textbook/pdf/jesc113.pdf"
+                }
+            ]
+        },
+        {
+            "subject": "Social Science - History",
+            "book_code": "jehs1",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "The Rise of Nationalism in Europe",
+                    "url": "https://ncert.nic.in/textbook/pdf/jehs101.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Nationalism in India",
+                    "url": "https://ncert.nic.in/textbook/pdf/jehs102.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "The Making of a Global World",
+                    "url": "https://ncert.nic.in/textbook/pdf/jehs103.pdf"
+                },
+                {
+                    "no": 4,
+                    "name": "The Age of Industrialisation",
+                    "url": "https://ncert.nic.in/textbook/pdf/jehs104.pdf"
+                },
+                {
+                    "no": 5,
+                    "name": "Print Culture and the Modern World",
+                    "url": "https://ncert.nic.in/textbook/pdf/jehs105.pdf"
+                }
+            ]
+        },
+        {
+            "subject": "Social Science - Geography",
+            "book_code": "jegy2",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "Resources and Development",
+                    "url": "https://ncert.nic.in/textbook/pdf/jegy201.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Forest and Wildlife Resources",
+                    "url": "https://ncert.nic.in/textbook/pdf/jegy202.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "Water Resources",
+                    "url": "https://ncert.nic.in/textbook/pdf/jegy203.pdf"
+                },
+                {
+                    "no": 4,
+                    "name": "Agriculture",
+                    "url": "https://ncert.nic.in/textbook/pdf/jegy204.pdf"
+                },
+                {
+                    "no": 5,
+                    "name": "Minerals and Energy Resources",
+                    "url": "https://ncert.nic.in/textbook/pdf/jegy205.pdf"
+                },
+                {
+                    "no": 6,
+                    "name": "Manufacturing Industries",
+                    "url": "https://ncert.nic.in/textbook/pdf/jegy206.pdf"
+                },
+                {
+                    "no": 7,
+                    "name": "Lifelines of National Economy",
+                    "url": "https://ncert.nic.in/textbook/pdf/jegy207.pdf"
+                }
+            ]
+        },
+        {
+            "subject": "Social Science - Civics",
+            "book_code": "jepv1",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "Power-sharing",
+                    "url": "https://ncert.nic.in/textbook/pdf/jepv101.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Federalism",
+                    "url": "https://ncert.nic.in/textbook/pdf/jepv102.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "Gender, Religion and Caste",
+                    "url": "https://ncert.nic.in/textbook/pdf/jepv103.pdf"
+                },
+                {
+                    "no": 4,
+                    "name": "Political Parties",
+                    "url": "https://ncert.nic.in/textbook/pdf/jepv104.pdf"
+                },
+                {
+                    "no": 5,
+                    "name": "Outcomes of Democracy",
+                    "url": "https://ncert.nic.in/textbook/pdf/jepv105.pdf"
+                }
+            ]
+        },
+        {
+            "subject": "Social Science - Economics",
+            "book_code": "jeec1",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "Development",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeec101.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Sectors of the Indian Economy",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeec102.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "Money and Credit",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeec103.pdf"
+                },
+                {
+                    "no": 4,
+                    "name": "Globalisation and the Indian Economy",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeec104.pdf"
+                },
+                {
+                    "no": 5,
+                    "name": "Consumer Rights",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeec105.pdf"
+                }
+            ]
+        },
+        {
+            "subject": "English (First Flight)",
+            "book_code": "jeff1",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "A Letter to God",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff101.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Nelson Mandela: Long Walk to Freedom",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff102.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "Two Stories about Flying",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff103.pdf"
+                },
+                {
+                    "no": 4,
+                    "name": "From the Diary of Anne Frank",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff104.pdf"
+                },
+                {
+                    "no": 5,
+                    "name": "Glimpses of India",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff105.pdf"
+                },
+                {
+                    "no": 6,
+                    "name": "Mijbil the Otter",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff106.pdf"
+                },
+                {
+                    "no": 7,
+                    "name": "Madam Rides the Bus",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff107.pdf"
+                },
+                {
+                    "no": 8,
+                    "name": "The Sermon at Benares",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff108.pdf"
+                },
+                {
+                    "no": 9,
+                    "name": "The Proposal",
+                    "url": "https://ncert.nic.in/textbook/pdf/jeff109.pdf"
+                }
+            ]
+        },
+        {
+            "subject": "Hindi (Kshitij Part-2)",
+            "book_code": "jhks1",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "Pad (Surdas)",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks101.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Ram-Lakshman-Parshuram Samvad",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks102.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "Aatmakathya",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks103.pdf"
+                },
+                {
+                    "no": 4,
+                    "name": "Utsah / At Nahin Rahi Hai",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks104.pdf"
+                },
+                {
+                    "no": 5,
+                    "name": "Yeh Danturit Muskan / Fasal",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks105.pdf"
+                },
+                {
+                    "no": 6,
+                    "name": "Sangatkar",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks106.pdf"
+                },
+                {
+                    "no": 7,
+                    "name": "Netaji Ka Chashma",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks107.pdf"
+                },
+                {
+                    "no": 8,
+                    "name": "Balgobin Bhagat",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks108.pdf"
+                },
+                {
+                    "no": 9,
+                    "name": "Lakhnavi Andaz",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks109.pdf"
+                },
+                {
+                    "no": 10,
+                    "name": "Ek Kahani Yeh Bhi",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks110.pdf"
+                },
+                {
+                    "no": 11,
+                    "name": "Naubatkhane Mein Ibadat",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks111.pdf"
+                },
+                {
+                    "no": 12,
+                    "name": "Sanskriti",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhks112.pdf"
+                }
+            ]
+        },
+        {
+            "subject": "Hindi (Kritika Part-2)",
+            "book_code": "jhkr1",
+            "chapters": [
+                {
+                    "no": 1,
+                    "name": "Mata Ka Aanchal",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhkr101.pdf"
+                },
+                {
+                    "no": 2,
+                    "name": "Sana-Sana Hath Jodi",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhkr102.pdf"
+                },
+                {
+                    "no": 3,
+                    "name": "Main Kyon Likhta Hoon?",
+                    "url": "https://ncert.nic.in/textbook/pdf/jhkr103.pdf"
+                }
+            ]
+        }
+    ]
+}
